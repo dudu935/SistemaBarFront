@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="986.0" prefWidth="1636.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="FielSerrana.ProdutoControllerUI">
+   <children>
+      <VBox layoutX="1.0" layoutY="31.0" prefHeight="382.0" prefWidth="224.0">
+         <children>
+            <Label prefHeight="27.0" prefWidth="122.0" text="Cadastro de produto" />
+            <TextField fx:id="campoNome" prefHeight="26.0" prefWidth="76.0" promptText="&quot;nome do produto&quot;" />
+            <TextField fx:id="campoPreco" layoutX="10.0" layoutY="37.0" prefHeight="26.0" prefWidth="70.0" promptText="&quot;Preço&quot;" />
+            <Button mnemonicParsing="false" onAction="#adicionarProduto" text="Adicionar" />
+            <Button mnemonicParsing="false" onAction="#AtualizarProduto" text="Atualizar" />
+            <Button mnemonicParsing="false" onAction="#limparFormulario" text="Limpar" />
+         </children>
+      </VBox>
+      <TableView fx:id="tabelaProdutos" layoutX="225.0" layoutY="32.0" prefHeight="315.0" prefWidth="448.0">
+        <columns>
+          <TableColumn fx:id="id" prefWidth="75.0" text="ID" />
+          <TableColumn fx:id="nome" prefWidth="75.0" text="Nome" />
+            <TableColumn fx:id="preco" prefWidth="75.0" text="Preço" />
+        </columns>
+      </TableView>
+      <Label layoutX="199.0" prefHeight="35.0" prefWidth="104.0" text="Produtos">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Separator layoutY="34.0" prefHeight="0.0" prefWidth="1636.0" />
+      <HBox layoutX="236.0" layoutY="365.0" prefHeight="48.0" prefWidth="264.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#listarProdutos" text="Listar" />
+            <Button mnemonicParsing="false" onAction="#removerProdutos" text="Remover" />
+            <Button mnemonicParsing="false" onAction="#editarProdutos" text="Editar" />
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>
